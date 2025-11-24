@@ -1,0 +1,9 @@
+class Counter:
+    count=1
+    @classmethod
+    def inc(cls):
+        cls.count+=2
+Counter.inc()
+Counter.inc()
+
+print(Counter.count)  # Output: 3
